@@ -550,9 +550,9 @@ figure p {
     gap: 20px;
   }
 
-  img { 
-    width: 80%;
-    height: 250px;
+  .avatar { 
+    width: 70%;
+    height: 350px;
   }
 
 /* ABOUT MEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEE */
